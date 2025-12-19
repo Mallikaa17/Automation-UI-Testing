@@ -1,0 +1,11 @@
+This is a sample test file for automation testing.
+
+This file will be uploaded during Use Case 2: Form with File Upload test.
+
+Test data:
+- File name: sample.txt
+- File type: Plain text
+- Purpose: Testing file upload functionality in Automation Anywhere forms
+
+Test execution timestamp: Will be filled during test run
+Automated by: Playwright Test Framework
